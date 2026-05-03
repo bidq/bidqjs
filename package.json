@@ -17,7 +17,7 @@
   },
   "homepage": "https://github.com/bidq/bidqjs#readme",
   "dependencies": {
-    "uuid": "^3.3.3"
+    "uuid": "^14.0.0"
   },
   "publishConfig": {
     "access": "public"
